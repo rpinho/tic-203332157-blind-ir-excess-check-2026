@@ -1,0 +1,17 @@
+{
+ "n_field": 245,
+ "kw1": {
+  "target": 0.057,
+  "field_median": 0.078,
+  "field_robust_scatter": 0.027,
+  "sigma": -0.51,
+  "percentile": 20.0
+ },
+ "w12": {
+  "target": 0.018,
+  "field_median": -0.076,
+  "field_robust_scatter": 0.043,
+  "sigma": 1.78,
+  "percentile": 91.0
+ }
+}

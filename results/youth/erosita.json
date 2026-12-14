@@ -1,0 +1,46 @@
+{
+ "DR1_Main_60arcsec_rows": 0,
+ "DR2_Main_60arcsec_rows": 0,
+ "UL_DR1_eRASS1_024": {
+  "Count": 2,
+  "Bkg_counts": 0.857207179069519,
+  "Bkg_SourceMap": 0.8574585318565369,
+  "Exposure": 145.16586303710938,
+  "UL_B": 8.653978412782176e-14,
+  "UL_S": 8.653806295687294e-14,
+  "Flag_pos": 0,
+  "de_sky": true,
+  "field": 199111,
+  "healpix": 26131518437,
+  "ra": 198.412502,
+  "dec": -19.634674,
+  "band": "024",
+  "dr_survey": "DR1_eRASS1"
+ },
+ "UL_DR2_eRASSc3_024": {
+  "Exposure": 422.6470947265625,
+  "UL_B": 3.079208708758191e-14,
+  "UL_S": 3.0117855637831065e-14,
+  "Flag_pos": 0,
+  "de_sky": true,
+  "field": 199111,
+  "healpix": 26131518437,
+  "ra": 198.412502,
+  "dec": -19.634674,
+  "band": "024",
+  "dr_survey": "DR2_eRASSc3"
+ },
+ "UL_DR2_eRASSc3_023": {
+  "Exposure": 315.6770324707031,
+  "UL_B": 2.448012766890356e-13,
+  "UL_S": 2.448012766890356e-13,
+  "Flag_pos": 0,
+  "de_sky": true,
+  "field": 199111,
+  "healpix": 26131518437,
+  "ra": 198.412502,
+  "dec": -19.634674,
+  "band": "023",
+  "dr_survey": "DR2_eRASSc3"
+ }
+}

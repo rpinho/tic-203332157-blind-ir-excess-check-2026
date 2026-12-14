@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "TIC 203332157: a blind check of its mid-infrared excess"
+message: "If you use this, please cite it as below."
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: CC-BY-4.0
+date-released: 2026-12-14
+repository-code: "https://github.com/rpinho/tic-203332157-blind-ir-excess-check-2026"

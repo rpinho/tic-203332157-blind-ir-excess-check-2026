@@ -1,0 +1,25 @@
+{
+ "irsa_tap": "https://irsa.ipac.caltech.edu/TAP",
+ "gaia_tap_failed": [
+  "https://gea.esac.esa.int/tap-server/tap (maintenance)",
+  "https://gaia.ari.uni-heidelberg.de/tap (DR4 only)"
+ ],
+ "legacy_dr10": "https://datalab.noirlab.edu/tap (after ~2 h of 503/JDBC errors)",
+ "simbad_tap": "https://simbad.cfa.harvard.edu/simbad/sim-tap (CDS 404)",
+ "sed": {
+  "svo_theory": "https://svo2.cab.inta-csic.es/theory/newov2/ssap.php (BT-Settl-CIFIST)",
+  "svo_fps": "https://svo2.cab.inta-csic.es/theory/fps/",
+  "calspec": "alpha_lyr_stis_012.fits (STScI)",
+  "irsa_dust": "IRSA DUST (SFD98/S&F11)",
+  "irsa_tap": "catalog rows, see data/sed/pull_log.json",
+  "lit": "arXiv 2103.00568 (Moor+2021) Table C1"
+ },
+ "youth": {
+  "simbad": "https://simbad.cfa.harvard.edu/simbad/sim-tap (CDS sim-tap 404)",
+  "vizier": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv (CDS 404)",
+  "erosita": "https://erosita.mpe.mpg.de/erodat/ (SCS + upperlimit/service)",
+  "mast": "Mast.Caom.Filtered, archive.stsci.edu/hlsps, astroquery.mast Catalogs Galex",
+  "irsa": "neowiser_p1bs_psd, allwise_p3as_mep, gaia_dr3_source, allwise_p3as_psd",
+  "banyan_sigma": "github.com/jgagneastro/banyan_sigma (local install)"
+ }
+}

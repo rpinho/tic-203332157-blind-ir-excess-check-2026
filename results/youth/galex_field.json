@@ -1,0 +1,14 @@
+{
+ "n_field_queried": 80,
+ "n_field_with_NUV": 19,
+ "target_NUV_minus_G": 9.315,
+ "field_NUV_minus_G_median": 8.879,
+ "field_NUV_minus_G_p05_p95": [
+  7.719,
+  9.559
+ ],
+ "target_residual_vs_field_trend": 0.524,
+ "field_residual_robust_scatter": 0.606,
+ "target_percentile_bluer_than": 78.9,
+ "note": "negative residual = NUV excess (activity). Faint field stars without a GALEX detection are missing, which biases the field toward bluer NUV-G."
+}

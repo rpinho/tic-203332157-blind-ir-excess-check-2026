@@ -1,0 +1,43 @@
+{
+ "mirror": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?",
+ "2RXS_60arcsec": {
+  "n": 0,
+  "nearest_r_arcmin": null,
+  "header": null
+ },
+ "2RXS_600arcsec": {
+  "n": 0,
+  "nearest_r_arcmin": null,
+  "header": null
+ },
+ "RASS_BSC_60arcsec": {
+  "n": 0,
+  "nearest_r_arcmin": null,
+  "header": null
+ },
+ "RASS_BSC_600arcsec": {
+  "n": 0,
+  "nearest_r_arcmin": null,
+  "header": null
+ },
+ "RASS_FSC_60arcsec": {
+  "n": 0,
+  "nearest_r_arcmin": null,
+  "header": null
+ },
+ "RASS_FSC_600arcsec": {
+  "n": 0,
+  "nearest_r_arcmin": null,
+  "header": null
+ },
+ "eRASS1_main_60arcsec": {
+  "n": 0,
+  "nearest_r_arcmin": null,
+  "header": null
+ },
+ "eRASS1_main_600arcsec": {
+  "n": 2,
+  "nearest_r_arcmin": "334.440",
+  "header": "_r\tIAUName\tUIdHard\tRA_ICRS\tDE_ICRS\tMLcts1\ts_MLcts1\te_MLcts1\tE_MLcts1\tMLFlux1\tMLBkg1\tMLExp1\tAPEBkg1\tAPEExp1\tMLctsP1\ts_MLctsP1\te_MLctsP1\tE_MLctsP1\tMLFluxP1\tMLBkgP1\tMLExpP1\tAPEBkgP1\tAPEExpP1\tMLctsP2\ts_MLctsP2\te_MLctsP2\tE_MLctsP2\tMLFluxP2\tMLBkgP2\tMLExpP2\tAPEBkgP2\tAPEExpP2\tMLctsP3\ts_MLctsP3\te_MLctsP3\tE_M"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "distance_pc": 105.43,
+ "BC_G": -0.257,
+ "Lbol_Lsun": {
+  "AG0": 0.1102,
+  "AG0.34": 0.1507,
+  "FLAME": 0.147
+ },
+ "logLx_over_Lbol_UL": {
+  "eRASS1_DR1_0.2-2.3keV": {
+   "flux_UL_cgs": 8.653978412782176e-14,
+   "logLx_UL": 29.06,
+   "with_L_AG0": -3.56,
+   "with_L_AG0.34": -3.7,
+   "with_L_FLAME": -3.69
+  },
+  "eRASS:3_DR2_0.2-2.3keV": {
+   "flux_UL_cgs": 3.079208708758191e-14,
+   "logLx_UL": 28.61,
+   "with_L_AG0": -4.01,
+   "with_L_AG0.34": -4.15,
+   "with_L_FLAME": -4.14
+  },
+  "ROSAT_2RXS_limit_estimate_0.1-2.4keV": {
+   "flux_UL_cgs": 1e-13,
+   "logLx_UL": 29.12,
+   "with_L_AG0": -3.5,
+   "with_L_AG0.34": -3.64,
+   "with_L_FLAME": -3.63
+  }
+ },
+ "note": "eRODat UL_B = Bayesian upper limit from the eRODat upper-limit service (Tubin-Arenas+2024), ECF for its default absorbed power law; a 0.3-1 keV coronal spectrum changes the ECF by tens of percent (~0.1 dex). The ROSAT number is the typical 2RXS detection limit at ~400 s exposure, not a measured limit at this position."
+}

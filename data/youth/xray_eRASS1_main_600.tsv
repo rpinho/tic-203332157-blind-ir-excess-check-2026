@@ -1,0 +1,136 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T15:55:18 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T15:55:18	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F682%2FA34%2Ferass1-m&-c=198.412502+-19.634674&-c.rs=600&-out.all=&-out.add=_r&-sort=_r&-out.max=200	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=198.412502-19.634674,rs=600.	
+#Constraint -out.max=200
+
+#RESOURCE=yCat_36820034
+#Name: J/A+A/682/A34
+#Title: SRG/eROSITA all-sky survey catalogs (eRASS1) (Merloni+, 2024)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/682/a34	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/682/a34	    IVOID of underlying data collection
+#INFO	creator=Merloni A.	    First author or institution
+#INFO	cites=bibcode:2024A&A...682A..34M	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2024	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/682/A34	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36820034	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-09-29	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H:	ICRS
+#Table	J_A_A_682_A34_erass1-m:
+#Name: J/A+A/682/A34/erass1-m
+#Title: All extended X-ray sources and all point-like X-ray sources with detection likelihood >6, detected over a broad 0.2-2.3keV band
+#Column	_r	(F7.3)	Distance from center (198.41250200000-19.63467400000)[ICRS]	[ucd=pos.angDistance]
+#Column	IAUName	(A23)	String containing the official IAU name of the source (IAUNAME) (1eRASS JHHMMSS.s+DDMMSS)	[ucd=meta.id;meta.main]
+#Column	UIdHard	(I13)	Hard catalog UID of the source with a strong association, or -UID if the association is weak (UId-1B in erass1-h.dat) (UID_Hard)	[ucd=meta.id]
+#Column	RA_ICRS	(F15.11)	Right ascension (ICRS), corrected (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Declination (ICRS), corrected (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	MLcts1	(F14.7)	Source net counts in 0.2-2.3keV band (ML_CTS_1)	[ucd=phot.count;em.X-ray]
+#Column	s_MLcts1	(F15.8)	? 1-sigma combined counts error in 0.2-2.3keV band (ML_CTS_ERR_1)	[ucd=stat.error;phot.count;em.X-ray.soft]
+#Column	e_MLcts1	(F16.9)	? 1-sigma lower counts error in 0.2-2.3keV band (ML_CTS_LOWERR_1)	[ucd=stat.error]
+#Column	E_MLcts1	(F16.9)	? 1-sigma upper counts error in 0.2-2.3keV band (ML_CTS_UPERR_1)	[ucd=stat.error;stat.max]
+#Column	MLFlux1	(D15.8)	Source flux in 0.2-2.3keV band (ML_FLUX_1)	[ucd=phot.flux;em.X-ray]
+#Column	MLBkg1	(F14.8)	Background at the source position in the 0.2-2.3keV band (ML_BKG_1)	[ucd=instr.background]
+#Column	MLExp1	(F13.7)	Vignetted exposure time at the source position in 0.2-2.3keV band (ML_EXP_1)	[ucd=time.duration;obs.exposure]
+#Column	APEBkg1	(D14.7)	Background counts extracted within the aperture in 0.2-2.3keV band, excluding nearby sources using the source map (APE_BKG_1)	[ucd=instr.background;em.X-ray.soft]
+#Column	APEExp1	(F13.7)	Exposure map value in 0.2-2.3keV band at the given position (APE_EXP_1)	[ucd=time.expo]
+#Column	MLctsP1	(D14.7)	Source net counts in 0.2-0.5keV band (ML_CTS_P1)	[ucd=phot.count;em.X-ray]
+#Column	s_MLctsP1	(F13.8)	1-sigma combined counts error in 0.2-0.5keV band (ML_CTS_ERR_P1)	[ucd=stat.error;phot.count;em.X-ray.soft]
+#Column	e_MLctsP1	(D14.7)	? 1-sigma lower counts error in 0.2-0.5keV band (ML_CTS_LOWERR_P1)	[ucd=stat.error]
+#Column	E_MLctsP1	(F14.8)	? 1-sigma upper counts error in 0.2-0.5keV band (ML_CTS_UPERR_P1)	[ucd=stat.error;stat.max]
+#Column	MLFluxP1	(D15.8)	Source flux in 0.2-0.5keV band (ML_FLUX_P1)	[ucd=phot.flux;em.X-ray]
+#Column	MLBkgP1	(F14.9)	Background at the source position in 0.2-0.5keV band (ML_BKG_P1)	[ucd=instr.background]
+#Column	MLExpP1	(F13.7)	Vignetted exposure time at the source position in 0.2-0.5keV band (ML_EXP_P1)	[ucd=time.duration;obs.exposure]
+#Column	APEBkgP1	(D14.7)	Background counts extracted within the aperture in 0.2-0.5keV band, excluding nearby sources using the source map (APE_BKG_P1)	[ucd=instr.background;em.X-ray.soft]
+#Column	APEExpP1	(F13.7)	Exposure map value at the given position in the 0.2-0.5keV band (APE_EXP_P1)	[ucd=time.expo]
+#Column	MLctsP2	(F17.11)	Source net counts in 0.5-1.0keV band (ML_CTS_P2)	[ucd=phot.count;em.X-ray]
+#Column	s_MLctsP2	(F14.9)	1-sigma combined counts error in 0.5-1.0keV band (ML_CTS_ERR_P2)	[ucd=stat.error;phot.count;em.X-ray.soft]
+#Column	e_MLctsP2	(F16.11)	? 1-sigma lower counts error in 0.5-1.0keV band (ML_CTS_LOWERR_P2)	[ucd=stat.error]
+#Column	E_MLctsP2	(F15.8)	? 1-sigma upper counts error in 0.5-1.0keV band (ML_CTS_UPERR_P2)	[ucd=stat.error;stat.max]
+#Column	MLFluxP2	(D15.8)	Source flux in 0.5-1.0keV band (ML_FLUX_P2)	[ucd=phot.flux;em.X-ray]
+#Column	MLBkgP2	(F14.9)	Background at the source position in 0.5-1.0keV band (ML_BKG_P2)	[ucd=instr.background]
+#Column	MLExpP2	(F13.7)	Vignetted exposure time at the source position in 0.5-1.0keV band (ML_EXP_P2)	[ucd=time.duration;obs.exposure]
+#Column	APEBkgP2	(F17.11)	Background counts extracted within the aperture in 0.5-1.0keV band, excluding nearby sources using the source map (APE_BKG_P2)	[ucd=instr.background;em.X-ray.soft]
+#Column	APEExpP2	(F13.7)	Exposure map value at the given position in the 0.5-1.0keV band (APE_EXP_P2)	[ucd=time.expo]
+#Column	MLctsP3	(D13.6)	Source net counts in 1.0-2.0keV band (ML_CTS_P3)	[ucd=phot.count;em.X-ray]
+#Column	s_MLctsP3	(F14.9)	1-sigma combined counts error in 1.0-2.0keV band (ML_CTS_ERR_P3)	[ucd=stat.error;phot.count;em.X-ray.soft]
+#Column	e_MLctsP3	(D13.6)	1-sigma lower counts error in 1.0-2.0keV band (ML_CTS_LOWERR_P3)	[ucd=stat.error]
+#Column	E_MLctsP3	(F15.8)	? 1-sigma upper counts error in 1.0-2.0keV band (ML_CTS_UPERR_P3)	[ucd=stat.error;stat.max]
+#Column	MLFluxP3	(D15.8)	Source flux in 1.0-2.0keV band (ML_FLUX_P3)	[ucd=phot.flux;em.X-ray]
+#Column	MLBkgP3	(F15.9)	Background at the source position in 1.0-2.0keV band (ML_BKG_P3)	[ucd=instr.background]
+#Column	MLExpP3	(F13.7)	Vignetted exposure time at the source position in 1.0-2.0keV band (ML_EXP_P3)	[ucd=time.duration;obs.exposure]
+#Column	APEBkgP3	(F17.11)	Background counts extracted within the aperture in 1.0-2.0keV band, excluding nearby sources using the source map (APE_BKG_P3)	[ucd=instr.background;em.X-ray.soft]
+#Column	APEExpP3	(F13.7)	Exposure map value at the given position in the 1.0-2.0keV band (APE_EXP_P3)	[ucd=time.expo]
+#Column	MLctsP4	(D14.7)	Source net counts in 2.0-5.0keV band (ML_CTS_P4)	[ucd=phot.count;em.X-ray]
+#Column	s_MLctsP4	(F14.9)	1-sigma combined counts error in 2.0-5.0keV band (ML_CTS_ERR_P4)	[ucd=stat.error;phot.count;em.X-ray.medium]
+#Column	e_MLctsP4	(D14.7)	1-sigma lower counts error in 2.0-5.0keV band (ML_CTS_LOWERR_P4)	[ucd=stat.error]
+#Column	E_MLctsP4	(F15.8)	? 1-sigma upper counts error in 2.0-5.0keV band (ML_CTS_UPERR_P4)	[ucd=stat.error;stat.max]
+#Column	MLFluxP4	(D15.8)	Source flux in 2.0-5.0keV band (ML_FLUX_P4)	[ucd=phot.flux;em.X-ray]
+#Column	MLBkgP4	(F13.8)	Background at the source position in 2.0-5.0keV band (ML_BKG_P4)	[ucd=instr.background]
+#Column	MLExpP4	(F13.7)	Vignetted exposure time at the source position in 2.0-5.0keV band (ML_EXP_P4)	[ucd=time.duration;obs.exposure]
+#Column	APEBkgP4	(F17.11)	Background counts extracted within the aperture in 2.0-5.0keV band, excluding nearby sources using the source map (APE_BKG_P4)	[ucd=instr.background;em.X-ray.medium]
+#Column	APEExpP4	(F13.7)	Exposure map value at the given position in the 2.0-5.0keV band (APE_EXP_P4)	[ucd=time.expo]
+#Column	MLctsP5	(D14.7)	Source net counts in 5.0-8.0keV band (ML_CTS_P5)	[ucd=phot.count;em.X-ray]
+#Column	s_MLctsP5	(F13.8)	1-sigma combined counts error in 5.0-8.0keV band (ML_CTS_ERR_P5)	[ucd=stat.error;phot.count;em.X-ray.medium]
+#Column	e_MLctsP5	(D14.7)	1-sigma lower counts error in 5.0-8.0keV band (ML_CTS_LOWERR_P5)	[ucd=stat.error]
+#Column	E_MLctsP5	(F13.8)	1-sigma upper counts error in 5.0-8.0keV band (ML_CTS_UPERR_P5)	[ucd=stat.error;stat.max]
+#Column	MLFluxP5	(D15.8)	Source flux in 5.0-8.0keV band (ML_FLUX_P5)	[ucd=phot.flux;em.X-ray]
+#Column	MLBkgP5	(F13.9)	Background at the source position in 5.0-8.0keV band (ML_BKG_P5)	[ucd=instr.background]
+#Column	MLExpP5	(F13.7)	Vignetted exposure time at the source position in 5.0-8.0keV band (ML_EXP_P5)	[ucd=time.duration;obs.exposure]
+#Column	APEBkgP5	(F17.11)	Background counts extracted within the aperture in 5.0-8.0keV band, excluding nearby sources using the source map (APE_BKG_P5)	[ucd=instr.background;em.X-ray.medium]
+#Column	APEExpP5	(F13.7)	Exposure map value at the given position in the 5.0-8.0keV band (APE_EXP_P5)	[ucd=time.expo]
+#Column	MLctsP6	(D15.8)	Source net counts in 4.0-10.0keV band (ML_CTS_P6)	[ucd=phot.count;em.X-ray]
+#Column	s_MLctsP6	(F13.8)	? 1-sigma combined counts error in 4.0-10.0keV band (ML_CTS_ERR_P6)	[ucd=stat.error;phot.count;em.X-ray.medium]
+#Column	e_MLctsP6	(D15.8)	? 1-sigma lower counts error in 4.0-10.0keV band (ML_CTS_LOWERR_P6)	[ucd=stat.error]
+#Column	E_MLctsP6	(F14.8)	? 1-sigma upper counts error in 4.0-10.0keV band (ML_CTS_UPERR_P6)	[ucd=stat.error;stat.max]
+#Column	MLFluxP6	(D15.8)	Source flux in 4.0-10.0keV band (ML_FLUX_P6)	[ucd=phot.flux;em.X-ray]
+#Column	MLBkgP6	(F12.8)	Background at the source position in 4.0-10.0keV band (ML_BKG_P6)	[ucd=instr.background]
+#Column	MLExpP6	(F13.7)	Vignetted exposure time at the source position in 4.0-10.0keV band (ML_EXP_P6)	[ucd=time.duration;obs.exposure]
+#Column	APEBkgP6	(F17.11)	Background counts extracted within the aperture in 4.0-10.0keV band, excluding nearby sources using the source map (APE_BKG_P6)	[ucd=instr.background;em.X-ray.medium]
+#Column	APEExpP6	(F13.7)	Exposure map value at the given position in the 4.0-10.0keV band (APE_EXP_P6)	[ucd=time.expo]
+#Column	MLctsP7	(F16.11)	Source net counts in 5.1-6.1keV band (ML_CTS_P7)	[ucd=phot.count;em.X-ray]
+#Column	s_MLctsP7	(F12.8)	1-sigma combined counts error in 5.1-6.1keV band (ML_CTS_ERR_P7)	[ucd=stat.error;phot.count;em.X-ray.medium]
+#Column	e_MLctsP7	(F14.11)	1-sigma lower counts error in 5.1-6.1keV band (ML_CTS_LOWERR_P7)	[ucd=stat.error]
+#Column	E_MLctsP7	(F12.8)	1-sigma upper counts error in 5.1-6.1keV band (ML_CTS_UPERR_P7)	[ucd=stat.error;stat.max]
+#Column	MLFluxP7	(D15.8)	Source flux in 5.1-6.1keV band (ML_FLUX_P7)	[ucd=phot.flux;em.X-ray]
+#Column	MLBkgP7	(F13.9)	Background at the source position in 5.1-6.1keV band (ML_BKG_P7)	[ucd=instr.background]
+#Column	MLExpP7	(F13.7)	Vignetted exposure time at the source position in 5.1-6.1keV band (ML_EXP_P7)	[ucd=time.duration;obs.exposure]
+#Column	APEBkgP7	(F16.11)	Background counts extracted within the aperture in 5.1-6.1keV band, excluding nearby sources using the source map (APE_BKG_P7)	[ucd=instr.background;em.X-ray.medium]
+#Column	APEExpP7	(F13.7)	Exposure map value at the given position in the 5.1-6.1keV band (APE_EXP_P7)	[ucd=time.expo]
+#Column	MLctsP8	(D14.7)	Source net counts in 6.2-7.1keV band (ML_CTS_P8)	[ucd=phot.count;em.X-ray]
+#Column	s_MLctsP8	(F11.8)	1-sigma combined counts error in 6.2-7.1keV band (ML_CTS_ERR_P8)	[ucd=stat.error;phot.count;em.X-ray.medium]
+#Column	e_MLctsP8	(D14.7)	1-sigma lower counts error in 6.2-7.1keV band (ML_CTS_LOWERR_P8)	[ucd=stat.error]
+#Column	E_MLctsP8	(F11.8)	1-sigma upper counts error in 6.2-7.1keV band (ML_CTS_UPERR_P8)	[ucd=stat.error;stat.max]
+#Column	MLFluxP8	(D15.8)	Source flux in 6.2-7.1keV band (ML_FLUX_P8)	[ucd=phot.flux;em.X-ray]
+#Column	MLBkgP8	(F12.9)	Background at the source position in 6.2-7.1keV band (ML_BKG_P8)	[ucd=instr.background]
+#Column	MLExpP8	(F13.7)	Vignetted exposure time at the source position in 6.2-7.1keV band (ML_EXP_P8)	[ucd=time.duration;obs.exposure]
+#Column	APEBkgP8	(F16.11)	Background counts extracted within the aperture in 6.2-7.1keV band, excluding nearby sources using the source map (APE_BKG_P8)	[ucd=instr.background;em.X-ray.medium]
+#Column	APEExpP8	(F13.7)	Exposure map value at the given position in the 6.2-7.1keV band (APE_EXP_P8)	[ucd=time.expo]
+#Column	MLctsP9	(D14.7)	Source net counts in 7.2-8.2keV band (ML_CTS_P9)	[ucd=phot.count;em.X-ray]
+#Column	s_MLctsP9	(F11.8)	1-sigma combined counts error in 7.2-8.2keV band (ML_CTS_ERR_P9)	[ucd=stat.error;phot.count;em.X-ray.medium]
+#Column	e_MLctsP9	(D14.7)	1-sigma lower counts error in 7.2-8.2keV band (ML_CTS_LOWERR_P9)	[ucd=stat.error]
+#Column	E_MLctsP9	(F11.8)	1-sigma upper counts error in 7.2-8.2keV band (ML_CTS_UPERR_P9)	[ucd=stat.error;stat.max]
+#Column	MLFluxP9	(D15.8)	Source flux in 7.2-8.2keV band (ML_FLUX_P9)	[ucd=phot.flux;em.X-ray]
+#Column	MLBkgP9	(F13.10)	Background at the source position in 7.2-8.2keV band (ML_BKG_P9)	[ucd=instr.background]
+#Column	MLExpP9	(F13.7)	Vignetted exposure time at the source position in 7.2-8.2keV band (ML_EXP_P9)	[ucd=time.duration;obs.exposure]
+#Column	APEBkgP9	(F16.11)	Background counts extracted within the aperture in 7.2-8.2keV band, excluding nearby sources using the source map (APE_BKG_P9)	[ucd=instr.background;em.X-ray.medium]
+#Column	APEExpP9	(F13.7)	Exposure map value at the given position in the 7.2-8.2keV band (APE_EXP_P9)	[ucd=time.expo]
+#Column	APEBkgS	(F14.9)	Background counts extracted within the aperture in 0.5-2.0keV band, excluding nearby sources using the source map (APE_BKG_S)	[ucd=instr.background;em.X-ray.soft]
+#Column	APEExpS	(F13.7)	Exposure map value at the given position in the 0.5-2.0keV band (APE_EXP_S)	[ucd=time.expo]
+_r	IAUName	UIdHard	RA_ICRS	DE_ICRS	MLcts1	s_MLcts1	e_MLcts1	E_MLcts1	MLFlux1	MLBkg1	MLExp1	APEBkg1	APEExp1	MLctsP1	s_MLctsP1	e_MLctsP1	E_MLctsP1	MLFluxP1	MLBkgP1	MLExpP1	APEBkgP1	APEExpP1	MLctsP2	s_MLctsP2	e_MLctsP2	E_MLctsP2	MLFluxP2	MLBkgP2	MLExpP2	APEBkgP2	APEExpP2	MLctsP3	s_MLctsP3	e_MLctsP3	E_MLctsP3	MLFluxP3	MLBkgP3	MLExpP3	APEBkgP3	APEExpP3	MLctsP4	s_MLctsP4	e_MLctsP4	E_MLctsP4	MLFluxP4	MLBkgP4	MLExpP4	APEBkgP4	APEExpP4	MLctsP5	s_MLctsP5	e_MLctsP5	E_MLctsP5	MLFluxP5	MLBkgP5	MLExpP5	APEBkgP5	APEExpP5	MLctsP6	s_MLctsP6	e_MLctsP6	E_MLctsP6	MLFluxP6	MLBkgP6	MLExpP6	APEBkgP6	APEExpP6	MLctsP7	s_MLctsP7	e_MLctsP7	E_MLctsP7	MLFluxP7	MLBkgP7	MLExpP7	APEBkgP7	APEExpP7	MLctsP8	s_MLctsP8	e_MLctsP8	E_MLctsP8	MLFluxP8	MLBkgP8	MLExpP8	APEBkgP8	APEExpP8	MLctsP9	s_MLctsP9	e_MLctsP9	E_MLctsP9	MLFluxP9	MLBkgP9	MLExpP9	APEBkgP9	APEExpP9	APEBkgS	APEExpS
+arcsec	 	 	deg	deg	ct	ct	ct	ct	mW/m2	arcmin-2	s	ct	s	ct	ct	ct	ct	mW/m2	arcmin-2	s	ct	s	ct	ct	ct	ct	mW/m2	arcmin-2	s	ct	s	ct	ct	ct	ct	mW/m2	mW/m2	s	ct	s	ct	ct	ct	ct	mW/m2	arcmin-2	s	ct	s	ct	ct	ct	ct	mW/m2	arcmin-2	s	ct	s	ct	ct	ct	ct	mW/m2	arcmin-2	s	ct	s	ct	ct	ct	ct	mW/m2	arcmin-2	s	ct	s	ct	ct	ct	ct	mW/m2	arcmin-2	s	ct	s	ct	ct	ct	ct	mW/m2	arcmin-2	s	ct	s	ct	s
+-------	-----------------------	-------------	---------------	---------------	--------------	---------------	----------------	----------------	---------------	--------------	-------------	--------------	-------------	--------------	-------------	--------------	--------------	---------------	--------------	-------------	--------------	-------------	-----------------	--------------	----------------	---------------	---------------	--------------	-------------	-----------------	-------------	-------------	--------------	-------------	---------------	---------------	---------------	-------------	-----------------	-------------	--------------	--------------	--------------	---------------	---------------	-------------	-------------	-----------------	-------------	--------------	-------------	--------------	-------------	---------------	-------------	-------------	-----------------	-------------	---------------	-------------	---------------	--------------	---------------	------------	-------------	-----------------	-------------	----------------	------------	--------------	------------	---------------	-------------	-------------	----------------	-------------	--------------	-----------	--------------	-----------	---------------	------------	-------------	----------------	-------------	--------------	-----------	--------------	-----------	---------------	-------------	-------------	----------------	-------------	--------------	-------------
+334.440	1eRASS J131345.4-193242	            0	198.43927481544	-19.54526356404	     5.0714283	     2.57682323	     2.186021328	     2.967624903	 3.25793334e-14	    1.03966236	  144.9385223	 8.6264324e-01	  144.9411621	 0.0000000e+00	   0.72418666	 0.0000000e+00	    0.72418666	 0.00000000e+00	   0.264226437	  147.1153107	 1.8546768e-01	  147.0520172	    2.05541491508	   1.491299987	   1.18091678619	     1.80168319	 1.02509647e-14	   0.528375864	  147.5418854	    0.39197650552	  147.4997864	 2.550436e+00	   1.892002225	 1.534811e+00	     2.24919391	 1.73229588e-14	    0.289887756	  145.1959229	    0.25189182162	  145.1869202	 6.6299272e-01	   1.095126510	 6.6299272e-01	     1.52726018	 3.63741189e-14	   0.35261437	  113.0009003	    0.48658838868	  113.1333313	 0.0000000e+00	   0.72418666	 0.0000000e+00	   0.72418666	 0.00000000e+00	  0.304137349	   71.5718460	    0.75555884838	   71.5669632	 0.00000000e+00	   0.57621974	 0.00000000e+00	    0.57621974	 0.00000000e+00	  0.54993075	   76.1042328	    1.36671471596	   76.1338577	   0.00000000000	  0.72418678	 0.00000000000	  0.72418678	 0.00000000e+00	  0.096821159	   78.9571991	   0.19748048484	   78.9455261	 0.0000000e+00	 0.72418672	 0.0000000e+00	 0.72418672	 0.00000000e+00	 0.091135494	   65.9684219	   0.22640614212	   65.9637909	 0.0000000e+00	 0.54074132	 0.0000000e+00	 0.54074132	 0.00000000e+00	 0.0936350450	   61.1744003	   0.23261435330	   61.1699448	   0.643868327	  146.5999756
+438.348	1eRASS J131321.0-194402	            0	198.33763230291	-19.73395548732	     5.9639812	     2.81595492	     2.458611250	     3.173298597	 3.83125674e-14	    1.04449415	  144.9408264	 8.4013629e-01	  144.8732452	 1.1588215e+00	   1.19484043	 8.2385290e-01	    1.56582773	 8.54388073e-15	   0.265515149	  147.1539001	 1.8632491e-01	  146.9992523	    2.58580017090	   1.801769733	   1.52994954586	     2.07358980	 1.28897035e-14	   0.528445125	  147.6157074	    0.39189654589	  147.4277191	 1.207704e+00	   1.312414646	 8.987730e-01	     1.72605622	 8.21610270e-15	    0.287348330	  144.9628296	    0.24289122224	  145.1161957	 4.9643219e-01	   1.131344080	 4.9643219e-01	     1.76625597	 2.72349079e-14	   0.35395074	  113.0055161	    0.48652055860	  113.0782242	 0.0000000e+00	   0.56756002	 0.0000000e+00	   0.56756002	 0.00000000e+00	  0.300414741	   71.4617157	    0.73793631792	   71.5662994	 0.00000000e+00	   0.55254430	 0.00000000e+00	    0.55254430	 0.00000000e+00	  0.54850382	   76.0238800	    1.34821224213	   76.1335449	   0.00000000000	  0.63377291	 0.00000000000	  0.63377291	 0.00000000e+00	  0.097353056	   78.8339233	   0.19874089956	   78.9166718	 0.0000000e+00	 0.72011256	 0.0000000e+00	 0.72011256	 0.00000000e+00	 0.089929074	   65.9822311	   0.22058585286	   65.9701691	 0.0000000e+00	 0.72011250	 0.0000000e+00	 0.72011250	 0.00000000e+00	 0.0924405456	   61.2260818	   0.22676241398	   61.2151909	   0.634787798	  146.5284424
+

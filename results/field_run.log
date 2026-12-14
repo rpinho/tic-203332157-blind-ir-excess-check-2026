@@ -1,0 +1,52 @@
+target class dwarf E3 1.435 Sig3 30.65 E4 3.286 Sig4 34.58 out3 False out4 False
+  G-Ks range of matched 2.4741058349609375 2.4741058349609375
+r=1.0 candidates 1 with WISE+Ks 1
+  G-Ks range of matched 2.4741058349609375 2.4741058349609375
+r=1.5 candidates 1 with WISE+Ks 1
+  G-Ks range of matched 2.4741058349609375 2.80960750579834
+r=2.0 candidates 3 with WISE+Ks 3
+  G-Ks range of matched 2.4741058349609375 2.80960750579834
+r=2.5 candidates 7 with WISE+Ks 7
+  G-Ks range of matched 2.4741058349609375 2.8304691314697266
+r=3.0 candidates 14 with WISE+Ks 14
+  G-Ks range of matched 2.4741058349609375 3.731639862060547
+r=3.5 candidates 24 with WISE+Ks 24
+  G-Ks range of matched 2.4741058349609375 3.731639862060547
+r=4.0 candidates 31 with WISE+Ks 31
+  G-Ks range of matched 2.4741058349609375 3.731639862060547
+r=4.5 candidates 40 with WISE+Ks 40
+  G-Ks range of matched 2.4741058349609375 3.731639862060547
+r=5.0 candidates 46 with WISE+Ks 46
+{
+ "radius_deg": 5.0,
+ "N": 46,
+ "target": {
+  "cls": "dwarf",
+  "bp_rp": 1.5865249633789062,
+  "G": 12.506217956542969
+ },
+ "W3": {
+  "E": 1.4345779274135086,
+  "Sig": 30.64730837238702,
+  "n_ctrl_ge": 0,
+  "p": 0.02127659574468085,
+  "excess_rule": false,
+  "bonferroni_0.005": false,
+  "ctrl_rate_sig_ge3": 0.0,
+  "ctrl_detected_frac": 1.0,
+  "ctrl_max_sig": 2.434682132724314,
+  "C1_null_valid": true
+ },
+ "W4": {
+  "E": 3.28608587432808,
+  "Sig": 34.57790629790178,
+  "n_ctrl_ge": 0,
+  "p": 0.02127659574468085,
+  "excess_rule": false,
+  "bonferroni_0.005": false,
+  "ctrl_rate_sig_ge3": 0.043478260869565216,
+  "ctrl_detected_frac": 0.08695652173913043,
+  "ctrl_max_sig": 4.948560682036838,
+  "C1_null_valid": false
+ }
+}

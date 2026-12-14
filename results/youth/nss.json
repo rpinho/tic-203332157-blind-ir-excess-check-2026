@@ -1,0 +1,6 @@
+{
+ "nss_two_body_orbit": "error: https://gea.esac.esa.int/tap-server/tap: ValueError: 1:0: syntax error; https://gaia.ari.uni-heidelberg.de/tap: 500 Server Error: 500 for url: https://gaia.ari.uni-heidelberg.de/tap/sync",
+ "nss_acceleration_astro": "error: https://gea.esac.esa.int/tap-server/tap: ValueError: 1:0: syntax error; https://gaia.ari.uni-heidelberg.de/tap: 500 Server Error: 500 for url: https://gaia.ari.uni-heidelberg.de/tap/sync",
+ "nss_non_linear_spectro": "error: https://gea.esac.esa.int/tap-server/tap: ValueError: 1:0: syntax error; https://gaia.ari.uni-heidelberg.de/tap: 500 Server Error: 500 for url: https://gaia.ari.uni-heidelberg.de/tap/sync",
+ "nss_vim_fl": "error: https://gea.esac.esa.int/tap-server/tap: ValueError: 1:0: syntax error; https://gaia.ari.uni-heidelberg.de/tap: 500 Server Error: 500 for url: https://gaia.ari.uni-heidelberg.de/tap/sync"
+}

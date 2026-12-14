@@ -1,0 +1,4 @@
+cone 0 ra=210.6 dec=54.1 gaia 2467 pass 149 total 149
+cone 1 ra=204.0 dec=-7.5 gaia 2338 pass 114 total 263
+cone 2 ra=20.1 dec=17.8 gaia 2361 pass 109 total 372
+cone 3 ra=50.6 dec=-29.2 gaia 2394 pass 116 total 488

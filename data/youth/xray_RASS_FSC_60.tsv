@@ -1,0 +1,43 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-14T15:55:11 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-14T15:55:11	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IX%2F29%2Frass_fsc&-c=198.412502+-19.634674&-c.rs=60&-out.all=&-out.add=_r&-sort=_r&-out.max=200	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=198.412502-19.634674,rs=60.	
+#Constraint -out.max=200
+
+#RESOURCE=yCat_9029
+#Name: IX/29
+#Title: ROSAT All-Sky Survey Faint Source Catalog (Voges+ 2000)
+#INFO	ivoid=ivo://cds.vizier/ix/29	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ix/29	    IVOID of underlying data collection
+#INFO	creator=Voges W.	    First author or institution
+#INFO	cites=bibcode:2000IAUC.7432R...1V	    Article or Data origin sources
+#INFO	journal=IAUC	    Journal name
+#INFO	original_date=2000	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IX/29	    Dataset landing page
+#INFO	publication_date=2008-07-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	IX_29_rass_fsc:
+#Name: IX/29/rass_fsc
+#Title: The ROSAT All Sky Survey Faint Source Catalog
+#Column	_r	(F5.2)	Distance from center (198.41250-19.63467)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	1RXS	(a16)	ROSAT All-Sky Survey Catalogue source name (1)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right ascension (J2000), decimal degrees	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination (J2000), decimal degrees	[ucd=pos.eq.dec;meta.main]
+#Column	PosErr	(I3)	? Total positional error (including 6" systematic error)	[ucd=stat.error]
+#Column	NewFlag	(A4)	[T._] 'new data' flags (3)	[ucd=meta.code]
+#Column	Count	(E9.2)	? Source countrate (4)	[ucd=phot.count;em.X-ray]
+#Column	e_Count	(E9.2)	? Error on Count (4)	[ucd=stat.error;phot.count]
+#Column	HR1	(F5.2)	[-1/1]? Hardness ratio 1 (5)	[ucd=phot.flux;arith.ratio]
+#Column	e_HR1	(F5.2)	? Error on HR1 (6)	[ucd=stat.error]
+#Column	HR2	(F5.2)	[-1/1]? hardness ratio 2 (5)	[ucd=phot.flux;arith.ratio]
+#Column	e_HR2	(F5.2)	? Error on HR2 (6)	[ucd=stat.error]

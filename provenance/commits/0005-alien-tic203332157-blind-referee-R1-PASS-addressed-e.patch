@@ -1,0 +1,148 @@
+From a03318241e61ad1c20508de561858512cfbfc4a8 Mon Sep 17 00:00:00 2001
+From: rpinho <5203934+rpinho@users.noreply.github.com>
+Date: Mon, 14 Dec 2026 17:16:02 -0500
+Subject: [PATCH 5/5] alien-tic203332157-blind: referee R1 (PASS) addressed:
+ errata, A1 clarification, A6, A7, softened comparison
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ alien_tic203332157_blind_1214/AMENDMENTS.md   | 17 +++++++++
+ alien_tic203332157_blind_1214/COMPARISON.md   | 28 +++++++++------
+ alien_tic203332157_blind_1214/RESULT_BLIND.md | 35 +++++++++++++++++++
+ 3 files changed, 69 insertions(+), 11 deletions(-)
+
+diff --git a/alien_tic203332157_blind_1214/AMENDMENTS.md b/alien_tic203332157_blind_1214/AMENDMENTS.md
+index 7de6316b6c..877ecbd3b3 100644
+--- a/alien_tic203332157_blind_1214/AMENDMENTS.md
++++ b/alien_tic203332157_blind_1214/AMENDMENTS.md
+@@ -31,3 +31,20 @@ frozen catalog-level rule (Sig >= 3 AND p < 0.01) cannot be met by any star, wha
+ is (Q1 NOT MET by the frozen rule, p = 0.021 in both bands, target above all 46 controls). An extension, decided after seeing this,
+ grows the same matched selection to 10-30 deg until >= 500 controls with AllWISE + Ks (src/field_wide.py) and recomputes p and C1.
+ It is labelled post-outcome wherever it is used.
++
++A1 clarification (after referee R1). Before A1, one locus attempt using the random_index query ran for >10 min and returned no
++rows; no locus, Sig, control or p value was computed from it. The worker scripts (imaging, SED, youth) were running at the time
++and produced their own outputs, but none uses the locus. field.py and positives.py had been written, and were first run after
++the cone-based locus existed. The FREEZE commit (051c6d4a77) is the only commit before the RESULT_BLIND commit (2a9bf33d11), so
++the order inside that window rests on file times and this statement, not on git.
++
++A6 (analysis-time, SED; from results/sed/DEPARTURES.md). The FREEZE SED photosphere is BT-Settl-CIFIST at the GSP-Phot
++Teff/logg/[M/H] rounded to the grid. That point (4400/4.5/0.0) fits the optical and NIR badly (chi2 = 211 over 6 bands). The
++SED worker reported the lowest-chi2 of 10 cases (4200/5.0, A = 0; chosen on optical/NIR only, before the dust fit) alongside
++it. A = 0 is used in the SED because GSP-Phot A_G = 0.34 exceeds the total Galactic column there (SFD/S&F E(B-V) 0.078-0.091),
++while the primary Sig statistic de-reddens with A_G = 0.34 as frozen (a 0.007 mag effect on E3). SED numbers are secondary and
++not used for any decision.
++
++A7 (analysis-time, youth; from results/youth/DEPARTURES.md). FREEZE gives no rule for calling a TESS period. The worker used
++"consistent within 10% across sectors and pipelines", set after seeing the periodograms (post-hoc). The amplitude argument
++(<= 0.6 ppt) gives the same answer without it.
+diff --git a/alien_tic203332157_blind_1214/COMPARISON.md b/alien_tic203332157_blind_1214/COMPARISON.md
+index d5c52fe7bd..ea30c6caf9 100644
+--- a/alien_tic203332157_blind_1214/COMPARISON.md
++++ b/alien_tic203332157_blind_1214/COMPARISON.md
+@@ -1,5 +1,9 @@
+ # COMPARISON: this blind check vs Antigravity's audit vs published work
+ 
++Statements here about Antigravity's audit were checked against its repository on this machine
++(agy_swarm_1213/alien_tic_203332157_audit), and statements about Torlakcik 2026 against arXiv:2609.12034. Neither is included in
++this repository, so a reader can verify them only at those sources.
++
+ Written after RESULT_BLIND.md was committed (2a9bf33d11, sha256 dde8a739…). Only then did I read Antigravity's audit
+ (agy_swarm_1213/alien_tic_203332157_audit: FREEZE, RESULTS, STATUS, LAUNCH_FACTS, REFEREE R1/R2; released as
+ github.com/rpinho/tic-203332157-midir-excess-audit-2026, doi:10.5281/zenodo.25192322). I also read the orchestrator's prior-art
+@@ -21,14 +25,13 @@ Both pipelines, run independently, reach the same physical picture: an old, sing
+ its luminosity re-emitted at ~225 K. Neither finds a youth, binary or artifact explanation.
+ 
+ ## Where they differ, and which is right
+-1. **"Unpublished" is wrong.**
++1. **"Unpublished" may be wrong.**
+    - Antigravity, and the orchestrator's prior-art note, call the star unpublished. The note says "SIMBAD not checked".
+-   - SIMBAD (CfA mirror) lists it in Mizuki et al. 2024, AJ 167, 275 (arXiv:2404.03907), a statistical Gaia/WISE/Spitzer
+-     warm-debris-disk frequency study. Their per-star table was not reachable, so the exact row is unverified.
+-   - The catalog-level excess is therefore most likely already in the literature, as one entry in a large statistical sample with
+-     no per-object vetting.
+-   - Both audits add per-object vetting, not discovery. Antigravity's README and LAUNCH_FACTS should not say the star is
+-     unflagged in the literature. Its attribution of the first flag to an X account should be read with that in mind.
++   - SIMBAD (CfA mirror) lists the star in the bibliography of Mizuki et al. 2024, AJ 167, 275 (arXiv:2404.03907), a statistical
++     Gaia/WISE/Spitzer warm-debris-disk frequency study. Their per-star table was not reachable. A SIMBAD link shows only that the
++     star appears in the paper, so whether it is one of their 373 W3 / 485 W4 excess stars is unverified.
++   - If it is, the catalog-level excess is already in the literature, and both audits add per-object vetting, not discovery.
++   - The Mizuki table should be checked before anyone calls the star new.
+ 2. **Legacy DR10 Tractor: we have it, they did not.**
+    - Antigravity had only the optical cutout JPEG (`UNAVAILABLE_OPTICAL_CUTOUT_ONLY`). I got the Tractor rows through Data Lab
+      after ~2 h of outages.
+@@ -55,6 +58,8 @@ its luminosity re-emitted at ~225 K. Neither finds a youth, binary or artifact e
+      AMENDMENTS A5) and 500 within 17° (post-outcome; p = 0.002 in both bands).
+    - It also ran 10 published warm-disk stars as positives (9/9 with data flagged), and three known blends (Hephaistos D/E/G; the
+      centroid test flags all three, D and E only marginally).
++   - The positives are all far more extreme than the target (lowest W3 Sig 47 vs 30.6), so they only show that very large
++     excesses are flagged.
+    - Real-data calibration is the stronger test. Its weakness here is my own FREEZE flaw (too small a frozen field). That is
+      disclosed, and in the post-outcome extension the target is an extreme outlier, so the conclusion doesn't hinge on the fix.
+ 6. **Chance alignment.**
+@@ -65,8 +70,9 @@ its luminosity re-emitted at ~225 K. Neither finds a youth, binary or artifact e
+ 7. **Label.**
+    - Antigravity's frozen verdict class is `ANOMALOUS_OLD_WARM_EXCESS`. It is defined by its own FREEZE, but read publicly it
+      suggests more than the data show.
+-   - This lane's verdict is UNEXPLAINED_EXCESS (W3), with natural warm dust as the default reading. W4 is contested, and by the
+-     letter of my FREEZE the result is NO_EXCESS, because the frozen p threshold cannot be met.
++   - This lane's verdict is UNEXPLAINED_EXCESS (W3), with natural warm dust as the default reading. Coincident sources within
++     ~1″ are not excluded. By the letter of my FREEZE, W3 is NO_EXCESS (the frozen p threshold cannot be met) and W4 is
++     ARTIFACT (literal A1). T_dust and f need W4; with W3 alone, f is 1.2–5% depending on the unknown temperature.
+    - Old stars with ~1% warm dust are a known rare class: BD+20 307, a Gyr-old binary with f ~ 4% (arXiv:1010.6218), and the
+      extreme debris disks of Moór et al. 2021, mostly 10–150 Myr.
+    - So "anomalous" is fair as "rare and unexplained", not as "beyond dust". Nothing in either audit needs anything but dust.
+@@ -98,5 +104,5 @@ The two blind pipelines agree on every physical number that matters. The differe
+ - X-ray: limit added.
+ - Calibration: real matched stars rather than synthetic ones.
+ 
+-None of these changes the verdict, a rare natural warm-dust excess around an old K dwarf, but the literature-status error should be
+-corrected in Antigravity's README and launch text before any social posting.
++None of these changes the verdict, a rare natural warm-dust excess around an old K dwarf, but the literature status should be checked
++against the Mizuki et al. table before either audit is described as a new find.
+diff --git a/alien_tic203332157_blind_1214/RESULT_BLIND.md b/alien_tic203332157_blind_1214/RESULT_BLIND.md
+index 6a35238715..8a921410e4 100644
+--- a/alien_tic203332157_blind_1214/RESULT_BLIND.md
++++ b/alien_tic203332157_blind_1214/RESULT_BLIND.md
+@@ -154,3 +154,38 @@ study.
+ - Gaia XP synthetic photometry.
+ - ASAS-SN/ZTF long-term light curves.
+ - The Mizuki et al. per-star row.
++
++## Errata after referee R1 (added 2026-12-14; the text above is left as frozen)
++The referee report is in `referee/REFEREE_R1.md`; the responses are in `referee/REFEREE_R1_RESPONSE.md`.
++- **C2, false sentence.** "The target's W3 Sig (30.6) sits within the positives' range (47–116)" is wrong: 30.6 is below the
++  lowest positive, 47.3. The positives are all extreme (E3 1.7–4.0 mag), so C2 shows only that the pipeline flags very large
++  excesses. It says nothing about behaviour near the threshold, or about K dwarfs at Ks ~10. AU Mic, listed in the FREEZE as a
++  weak case, got no score (no AllWISE/2MASS row was attached).
++- **T_dust and f depend on W4.** The blackbody fit uses only two points, W3 and W4, so it has zero degrees of freedom.
++  - With W3 alone T is unconstrained: f ≈ 0.047, 0.024, 0.015, 0.012 and 0.013 at T = 150, 180, 225, 300 and 400 K (referee's
++    numbers).
++  - Every T and f quoted above is conditional on W4 being real. The comparison with BD+20 307 and the Moór et al. systems is too.
++- **"On the star" holds only beyond ~1.4″.** The W3 excess is ~73% of the W3 flux, so the 1.0″ centroid threshold detects a
++  contaminant carrying it only at ≳1.4″. Tractor neighbour sums cannot see a source inside the star's own PSF fit.
++  - The measured W3−W1 offset of 0.33″ (≈5σ, below threshold) is unexplained. It is consistent with a band-to-band systematic in
++    this AllWISE tile: Antigravity measured 0.33″ in the same direction on three excess-free stars in tile 1984m197_ac51. It is
++    also consistent with a faint close contaminant.
++  - Coincident sources within ~1″ are not excluded.
++  - Checks missing next to the W3 verdict: unWISE centroids, and Legacy A2(i) on the known blends (C3).
++- **Literal W4 verdict.** By the frozen precedence W4 is **ARTIFACT**: A1 read literally, with w4sat = 0.004 (0.4% of W4 pixels)
++  and w4flg = 17, and ARTIFACT takes precedence over BLEND. "Contested" is our post-outcome reading (A3, A4).
++  - Tractor's forced W4 for the star is 9922 nmgy, 154% of AllWISE's 6427 nmgy. Its W4 deblend does not conserve flux here, so the
++    signed and positive-only fractions are both unreliable.
++- **Field statements.** The 500 controls reach 17.3°, so they do not share the target's sky region. p = 0.002 is the floor for
++  N = 500 and carries no trial correction for a target picked because it is unusual. The plainer statement: the target's W3 Sig
++  is 30.6 and the highest control's is 8.0.
++  - In W4 only 4.8% of controls are detected, so the W4 p value says little.
++- **Youth.** "Old" overstates it. The tests rule out a young (≲ a few hundred Myr), active star. They have little power at 0.1–0.7 Gyr
++  (no lithium or Hα, MH08 extrapolated). The X-ray limit only marginally tests the −4.0 threshold.
++- **Locus extrapolation.** The locus sample spans Ks 5.5–9.0 and the target is at Ks 9.84. The locus median drifts by +0.04 mag
++  over that range, which is negligible against E3 = 1.43.
++- **IRAC 5.8 µm** confirms the star's position, not the 12–22 µm source. It is not W3 blend evidence.
++- **Mizuki et al. 2024.** SIMBAD's link shows only that the star appears in the paper; whether it is one of their excess stars is
++  unverified. "Probably already published" should read "possibly; unverified".
++- **Blindness.** The workers were given the target's catalog photometry, including the size of the excess. The analysis was blind
++  to Antigravity's audit, not to the catalog excess.
+-- 
+2.54.0 (Apple Git-157)
+

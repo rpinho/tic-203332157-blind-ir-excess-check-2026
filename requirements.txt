@@ -1,0 +1,9 @@
+pyvo
+astropy<7
+astroquery
+numpy
+pandas
+matplotlib
+scipy
+lightkurve
+pytest

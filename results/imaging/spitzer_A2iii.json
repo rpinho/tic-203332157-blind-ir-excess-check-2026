@@ -1,0 +1,31 @@
+{
+ "epoch_yr": 2005.5380150581793,
+ "star_at_epoch": [
+  198.4122519805956,
+  -19.634555343654117
+ ],
+ "bands": {
+  "IRAC1": "no coverage at the star (cov=0/NaN; star off this channel's field of view)",
+  "IRAC2": "no coverage at the star (cov=0/NaN; star off this channel's field of view)",
+  "IRAC3": {
+   "coverage_at_star": 1.0087510347366333,
+   "pixscale": 0.600012,
+   "flux_mJy": 16.08521763708732,
+   "err_mJy_bgonly": 0.017873540785456304,
+   "snr": 899.9457818775259,
+   "fw_centroid_off_arcsec": 0.30930141213321477,
+   "gauss_off_arcsec": 0.2965271701869223,
+   "gauss_fwhm_arcsec": 2.1567867128295384,
+   "peaks_within_12arcsec_gt5sigma": [
+    {
+     "sep_arcsec": 0.61,
+     "peak_snr": 615.7,
+     "ra": 198.4123327958545,
+     "dec": -19.634403263899785
+    }
+   ]
+  },
+  "IRAC4": "no coverage at the star (cov=0/NaN; star off this channel's field of view)",
+  "MIPS24": "no coverage at the star (cov=0/NaN; star off this channel's field of view)"
+ }
+}

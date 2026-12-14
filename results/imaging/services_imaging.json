@@ -1,0 +1,18 @@
+{
+ "allwise_atlas_ibe": {
+  "TIC203332157": "1984m197_ac51",
+  "HephD": "3524p045_ac51",
+  "HephE": "0599m107_ac51",
+  "HephG": "3539p000_ac51"
+ },
+ "failures": [
+  "unwise TIC203332157: http://unwise.me/cutout_fits?version=allwise&ra=198.412502&dec=-19.634674&size=120&bands=1234&file_img_m=on&file_invvar_m=on&file_std_m=on&file_n_m=on",
+  "legacy cutout TIC203332157: https://www.legacysurvey.org/viewer/jpeg-cutout?ra=198.412502&dec=-19.634674&layer=ls-dr10&pixscale=0.262&size=240",
+  "unwise HephD: http://unwise.me/cutout_fits?version=allwise&ra=351.963728&dec=5.107262&size=120&bands=1234&file_img_m=on&file_invvar_m=on&file_std_m=on&file_n_m=on",
+  "legacy cutout HephD: https://www.legacysurvey.org/viewer/jpeg-cutout?ra=351.963728&dec=5.107262&layer=ls-dr10&pixscale=0.262&size=240",
+  "unwise HephE: http://unwise.me/cutout_fits?version=allwise&ra=60.532488&dec=-10.911313&size=120&bands=1234&file_img_m=on&file_invvar_m=on&file_std_m=on&file_n_m=on",
+  "legacy cutout HephE: https://www.legacysurvey.org/viewer/jpeg-cutout?ra=60.532488&dec=-10.911313&layer=ls-dr10&pixscale=0.262&size=240",
+  "unwise HephG: http://unwise.me/cutout_fits?version=allwise&ra=353.88516&dec=-0.073612&size=120&bands=1234&file_img_m=on&file_invvar_m=on&file_std_m=on&file_n_m=on",
+  "legacy cutout HephG: https://www.legacysurvey.org/viewer/jpeg-cutout?ra=353.88516&dec=-0.073612&layer=ls-dr10&pixscale=0.262&size=240"
+ ]
+}

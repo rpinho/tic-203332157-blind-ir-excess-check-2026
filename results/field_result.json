@@ -1,0 +1,33 @@
+{
+ "radius_deg": 5.0,
+ "N": 46,
+ "target": {
+  "cls": "dwarf",
+  "bp_rp": 1.5865249633789062,
+  "G": 12.506217956542969
+ },
+ "W3": {
+  "E": 1.4345779274135086,
+  "Sig": 30.64730837238702,
+  "n_ctrl_ge": 0,
+  "p": 0.02127659574468085,
+  "excess_rule": false,
+  "bonferroni_0.005": false,
+  "ctrl_rate_sig_ge3": 0.0,
+  "ctrl_detected_frac": 1.0,
+  "ctrl_max_sig": 2.434682132724314,
+  "C1_null_valid": true
+ },
+ "W4": {
+  "E": 3.28608587432808,
+  "Sig": 34.57790629790178,
+  "n_ctrl_ge": 0,
+  "p": 0.02127659574468085,
+  "excess_rule": false,
+  "bonferroni_0.005": false,
+  "ctrl_rate_sig_ge3": 0.043478260869565216,
+  "ctrl_detected_frac": 0.08695652173913043,
+  "ctrl_max_sig": 4.948560682036838,
+  "C1_null_valid": false
+ }
+}

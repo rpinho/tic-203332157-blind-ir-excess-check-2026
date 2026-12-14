@@ -1,0 +1,47 @@
+{
+ "UVW_kms": [
+  53.56,
+  -4.92,
+  1.4
+ ],
+ "UVW_err": [
+  0.31,
+  0.36,
+  0.44
+ ],
+ "XYZ_pc": [
+  49.7,
+  -59.1,
+  71.8
+ ],
+ "speed_kms": 53.81,
+ "dUVW_to_group_kms": {
+  "beta Pic MG": 66.2,
+  "AB Dor MG": 66.4,
+  "Tuc-Hor": 65.4,
+  "Columba": 68.1,
+  "Carina": 66.8,
+  "Argus": 75.7,
+  "TW Hya": 66.5,
+  "LCC": 63.7,
+  "UCL": 60.8,
+  "Hyades": 96.4,
+  "Octans": 69.2,
+  "32 Ori": 68.6,
+  "Carina-Near": 80.7,
+  "Ursa Major": 40.9
+ },
+ "banyan_top_probs": {
+  "FIELD": 1.0,
+  "THEIA6046": 1.72e-08,
+  "HSC2574": 1.32e-11,
+  "CUMA": 1.65e-18,
+  "THEIA1006": 2.66e-21,
+  "THEIA345": 1.28e-25
+ },
+ "banyan_n_hypotheses": 7697,
+ "banyan_best": "FIELD",
+ "banyan_max_nonfield": {
+  "THEIA6046": 1.72e-08
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "n_field": 6000,
+ "n_dwarfs": 5268,
+ "MG_target": 7.391,
+ "bp_rp_target": 1.5865,
+ "no_extinction": {
+  "bp_rp": 1.587,
+  "M_G": 7.391,
+  "MS_median_M_G": 7.35,
+  "MS_robust_scatter": 0.145,
+  "height_above_MS_mag": -0.042,
+  "PMS_flag(>0.5)": false
+ },
+ "gspphot_AG_0.34": {
+  "bp_rp": 1.407,
+  "M_G": 7.051,
+  "MS_median_M_G": 6.879,
+  "MS_robust_scatter": 0.128,
+  "height_above_MS_mag": -0.172,
+  "PMS_flag(>0.5)": false
+ }
+}

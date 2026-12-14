@@ -1,0 +1,41 @@
+{
+ "n": 3,
+ "rows": [
+  {
+   "distance_arcmin": 0.01279073968771652,
+   "nuv_mag": 21.8210564,
+   "nuv_magerr": 0.08672129,
+   "fuv_mag": NaN,
+   "fuv_magerr": NaN,
+   "nuv_exptime": 4451.5,
+   "fuv_exptime": 0.0,
+   "nuv_artifact": 0,
+   "fuv_artifact": null,
+   "survey": "GII"
+  },
+  {
+   "distance_arcmin": 0.02501823867502727,
+   "nuv_mag": 21.9683685,
+   "nuv_magerr": 0.160313115,
+   "fuv_mag": NaN,
+   "fuv_magerr": NaN,
+   "nuv_exptime": 1568.0,
+   "fuv_exptime": 1568.0,
+   "nuv_artifact": 0,
+   "fuv_artifact": 0,
+   "survey": "GII"
+  },
+  {
+   "distance_arcmin": 0.04315106946895604,
+   "nuv_mag": 21.6534157,
+   "nuv_magerr": 0.312076271,
+   "fuv_mag": NaN,
+   "fuv_magerr": NaN,
+   "nuv_exptime": 222.0,
+   "fuv_exptime": 222.0,
+   "nuv_artifact": 0,
+   "fuv_artifact": 0,
+   "survey": "AIS"
+  }
+ ]
+}
