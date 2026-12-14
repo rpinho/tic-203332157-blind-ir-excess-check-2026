@@ -1,5 +1,7 @@
 # TIC 203332157: a blind check of its mid-infrared excess
 
+DOI: [10.5281/zenodo.25213967](https://doi.org/10.5281/zenodo.25213967) (v1.0; all versions: 10.5281/zenodo.25213966)
+
 The question: does the K dwarf TIC 203332157 (Gaia DR3 3507313007364356608, WISEA J131338.96-193804.5, 105 pc) really
 have a 12 and 22 µm excess? If it does, is it a background source in the WISE beam, a WISE artifact, a young star with a
 disk, or a companion? Another analysis reported an anomaly here. This one was run blind to it. It is a check of the
